@@ -1,4 +1,4 @@
-def find_more(data)
+def find_mode(data)
   if not data:
     return None
   frequency = {}
